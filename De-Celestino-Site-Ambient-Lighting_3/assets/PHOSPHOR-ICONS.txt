@@ -1,0 +1,5 @@
+Icon family: Phosphor Icons / regular weight
+Web package: @phosphor-icons/web 2.1.2
+License: MIT
+Source: https://github.com/phosphor-icons/web
+Icons used: scales, gavel, handshake, hand-coins, house-line, users-three, briefcase, buildings, signature, bank, book-open-text.
