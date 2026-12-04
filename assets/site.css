@@ -1,0 +1,197 @@
+:root{--ink:#231f20;--paper:#f5f1e8;--white:#fffdf8;--brass:#a78b56;--brass-dark:#80683d;--muted:#615b53;--line:#d5ccbd;--serif:Georgia,"Times New Roman",serif;--sans:"Poppins",Aptos,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 var(--sans);overflow-x:hidden}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--brass);outline-offset:3px}::selection{background:#d7c7a4;color:var(--ink)}img,svg{max-width:100%}.wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}.skip{position:absolute;top:-70px;left:20px;padding:12px;background:var(--white);z-index:10}.skip:focus{top:10px}
+.masthead{position:sticky;top:0;z-index:8;background:rgba(245,241,232,.97);border-bottom:1px solid var(--line)}.head-inner{height:88px;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{display:flex;align-items:center;min-width:180px}.brand img{width:230px;height:64px;object-fit:contain;object-position:left center}.nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px)}.nav a{text-decoration:none;font-size:12px;white-space:nowrap}.nav a[aria-current=page]{text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:7px}.nav .nav-cta{padding:12px 16px;background:var(--ink);color:var(--white)}.nav .nav-cta:hover,.button.dark:hover{background:var(--brass);color:var(--ink)}.menu-toggle{display:none;border:1px solid var(--ink);background:none;color:var(--ink);padding:10px}.menu-toggle svg{display:block;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7}
+.hero{background:var(--ink);color:var(--white);padding:78px 0 82px}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.72fr);gap:64px;align-items:center}.hero h1{font:400 clamp(45px,7vw,88px)/.98 var(--serif);letter-spacing:-.03em;max-width:850px;margin:0 0 22px}.hero .subhead{font:italic 21px/1.45 var(--serif);color:#d8c8a6;max-width:610px;margin:0 0 22px}.hero .lead{max-width:70ch;color:#f1ebdf;font-size:15px}.hero-art{position:relative;min-height:290px;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,rgba(35,31,32,.12),rgba(35,31,32,.42)),url('https://www.decelestino.com/hero-stand.jpg') center/cover no-repeat;border:1px solid rgba(255,255,255,.23)}.hero-art:after{content:"";position:absolute;inset:15px;border:1px solid rgba(215,199,164,.55);pointer-events:none}.hero-art img{position:relative;z-index:1;width:min(80%,340px);filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}.hero-plain{padding:74px 0 76px}.hero-plain .hero-grid{grid-template-columns:1fr}.hero-plain h1{font-size:clamp(43px,6vw,72px);max-width:900px}.hero-plain .subhead{max-width:760px}.hero-plain .lead{max-width:72ch}.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 17px;color:var(--brass);font-size:10px;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";width:29px;height:1px;background:currentColor}.hero .eyebrow{color:#d7c7a4}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 18px;border:1px solid var(--ink);font-size:12px;text-decoration:none;transition:background .18s,color .18s,border-color .18s}.button.dark{background:var(--ink);color:var(--white)}.button.light{border-color:#d7c7a4;color:var(--white)}.button.light:hover{background:var(--brass);border-color:var(--brass);color:var(--ink)}.button.gold{background:var(--brass);border-color:var(--brass);color:var(--ink)}.button.gold:hover{background:#c0a975}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.section{padding:78px 0}.section.white{background:var(--white)}.section.dark{background:var(--ink);color:var(--white)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:36px}.section-head h2,.section h2{font:400 clamp(31px,4vw,48px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}.section-head p{max-width:55ch;margin:0;color:var(--muted);font-size:14px}.section.dark .section-head p{color:#e3dacb}.prose{max-width:72ch;font-size:15px;color:#4d4841}.prose p:last-child{margin-bottom:0}.prose h2{font:400 31px/1.14 var(--serif);margin:48px 0 14px}.prose h3{font:500 17px/1.3 var(--sans);margin:30px 0 8px}.split{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:start}.split .prose{max-width:unset}.rule{width:48px;height:2px;background:var(--brass);margin:20px 0}.statement{font:400 clamp(26px,3.4vw,40px)/1.18 var(--serif);max-width:17ch}.value-list{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}.value{padding:20px 0;border-top:1px solid var(--line)}.value h3{font:400 22px/1.2 var(--serif);margin:0 0 8px}.value p{font-size:13px;margin:0;color:var(--muted)}.on-dark .value{border-color:#57514a}.on-dark .value p{color:#e2d9ca}.on-dark .value h3{color:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{min-height:200px;padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s}.service:hover{background:#eee6d7}.service h3{font:400 23px/1.1 var(--serif);margin:13px 0 9px}.service p{font-size:12px;line-height:1.55;color:var(--muted);margin:0}.mini-icon{width:35px;height:35px;color:var(--brass-dark)}.mini-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.link-arrow{display:inline-block;margin-top:15px;font-size:11px;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
+.commitments{display:grid;grid-template-columns:1fr 1fr;gap:0 42px}.commitment{padding:20px 0;border-top:1px solid rgba(255,255,255,.25)}.commitment h3{font:400 23px/1.2 var(--serif);margin:0 0 7px}.commitment p{margin:0;color:#e1d9cd;font-size:13px}.cta-band{background:var(--brass);padding:60px 0;color:var(--ink)}.cta-grid{display:flex;justify-content:space-between;align-items:center;gap:30px}.cta-band h2{font:400 clamp(30px,4vw,46px)/1.1 var(--serif);max-width:650px;margin:0 0 10px}.cta-band p{max-width:65ch;margin:0;font-size:14px}.cta-band .button{flex:none;background:var(--ink);color:white;border-color:var(--ink)}
+.practice-index{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 44px}.practice-index a{font-size:11px;text-decoration:none;padding:8px 11px;border:1px solid var(--line);background:var(--white)}.practice-index a:hover{background:var(--ink);border-color:var(--ink);color:white}.practice-blocks{display:grid;gap:14px}.practice-block{display:grid;grid-template-columns:190px minmax(0,1fr);gap:34px;align-items:center;padding:36px clamp(24px,5vw,64px);min-height:205px;background:var(--ink);color:var(--white)}.practice-block:nth-child(even){background:var(--brass);color:var(--ink)}.practice-icon{display:flex;align-items:center;justify-content:center;height:130px;border-right:1px solid currentColor;color:#d7c7a4}.practice-block:nth-child(even) .practice-icon{color:#332d26}.practice-icon svg{width:92px;height:92px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}.practice-copy h2{font:400 clamp(25px,3.1vw,36px)/1.08 var(--serif);margin:0 0 12px}.practice-copy p{max-width:74ch;margin:0 0 9px;color:#e5ded2;font-size:13px}.practice-block:nth-child(even) .practice-copy p{color:#29251f}.practice-copy p:last-child{margin-bottom:0}.practice-copy a{display:inline-block;margin-top:12px;font-size:11px;text-decoration-thickness:1px;text-underline-offset:4px}
+.practice-services-grid .practice-service{display:flex;min-height:238px;flex-direction:column;color:var(--ink);transition:background .2s,color .2s,border-color .2s}.practice-service .link-arrow{margin-top:auto;padding-top:17px}.practice-service:hover,.practice-service:focus-visible{background:#eee6d7;border-color:var(--line);color:var(--ink)}.practice-service:hover p,.practice-service:focus-visible p{color:var(--muted)}.practice-service:hover .mini-icon,.practice-service:focus-visible .mini-icon{color:var(--brass-dark)}.practice-service:hover .link-arrow,.practice-service:focus-visible .link-arrow{text-decoration-color:var(--brass)}.practice-detail-list{border-top:1px solid var(--line)}.practice-detail{max-width:78ch;padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:110px}.practice-detail h3{display:flex;align-items:center;gap:11px;font:400 24px/1.2 var(--serif);margin:0 0 10px}.practice-detail h3 .ph{color:var(--brass-dark);font-size:23px;line-height:1}.practice-detail p{margin:0 0 10px;color:#514b43;font-size:13px}.practice-detail>a{font-size:11px;text-decoration-thickness:1px;text-decoration-color:var(--brass);text-underline-offset:4px}
+.steps{border-top:1px solid var(--line)}.step{display:grid;grid-template-columns:88px 1fr;gap:24px;padding:27px 0;border-bottom:1px solid var(--line)}.step-mark{font:400 44px/.95 var(--serif);color:var(--brass-dark)}.step h2{font:400 25px/1.15 var(--serif);margin:0 0 8px}.step p{max-width:75ch;margin:0;color:#555047;font-size:14px}.founder{display:grid;grid-template-columns:.7fr 1.3fr;gap:52px;align-items:center}.founder-mark{min-height:320px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:var(--brass);border:1px solid var(--brass)}.founder-mark svg{width:130px;height:160px;fill:none;stroke:currentColor;stroke-width:1.3}.founder h2{font:400 36px/1.1 var(--serif);margin:0 0 8px}.founder .role{color:#e0c78f;font-size:12px;letter-spacing:.07em;margin:0 0 19px}.founder .prose{max-width:unset;color:#e9e1d4}
+.contact-grid{display:grid;grid-template-columns:minmax(270px,.78fr) minmax(0,1.22fr);gap:58px;align-items:start}.contact-list{margin:0}.contact-row{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:17px 0;border-top:1px solid var(--line)}.contact-row:last-child{border-bottom:1px solid var(--line)}.contact-row .mini-icon{width:29px;height:29px}.contact-row dt{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}.contact-row dd{margin:0;font-size:14px}.form-panel{background:var(--white);border:1px solid var(--line);padding:clamp(23px,4vw,42px)}.form-panel h2{font:400 36px/1.1 var(--serif);margin:0 0 10px}.form-intro{font-size:13px;color:var(--muted);margin:0 0 24px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}.field{display:grid;gap:6px;min-width:0}.field.wide{grid-column:1/-1}.field label{font-size:11px}.field input,.field select,.field textarea{width:100%;border:1px solid #bfb6a8;background:#fffefa;color:var(--ink);border-radius:0;padding:11px 12px;font:13px/1.45 var(--sans)}.field textarea{min-height:108px;resize:vertical}.field input::placeholder,.field textarea::placeholder{color:#716b61}.help{font-size:10px;color:#5b554c;margin:0}.check{display:grid;grid-template-columns:18px 1fr;gap:10px;margin:22px 0;font-size:11px;line-height:1.5}.check input{width:16px;height:16px;accent-color:var(--ink)}.form-status{min-height:20px;color:#51442d;font-size:11px;margin:10px 0 0}.notice{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:11px;color:#514b43}.notice strong{display:block;font-size:12px;color:var(--ink);margin-bottom:5px}.notice p:last-child{margin-bottom:0}
+.legal-layout{display:grid;grid-template-columns:220px minmax(0,760px);gap:70px;align-items:start}.legal-aside{position:sticky;top:120px;border-top:1px solid var(--line);padding-top:16px}.legal-aside strong{display:block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:11px}.legal-aside a{display:block;margin:9px 0;font-size:11px;color:#5d5549}.legal-copy{max-width:72ch}.legal-copy>p:first-child{font:400 19px/1.55 var(--serif);color:#454039}.legal-copy h2{padding-top:18px;border-top:1px solid var(--line);font:400 25px/1.2 var(--serif);margin:34px 0 10px}.legal-copy p{font-size:14px;color:#4d4841}.footer{background:var(--ink);color:#f6efe2;padding:48px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:38px;padding-bottom:35px}.footer-name{font:400 27px/1.1 var(--serif)}.footer-motto{color:#d3c19b;font:italic 15px var(--serif);margin:11px 0}.footer h2{font:500 10px var(--sans);letter-spacing:.17em;text-transform:uppercase;color:#d3c19b;margin:4px 0 14px}.footer p,.footer a{font-size:11px;color:#f0e8db}.footer p{margin:0 0 8px}.footer-links{display:grid;gap:6px}.footer-bottom{border-top:1px solid #514b43;padding-top:16px;display:flex;justify-content:space-between;align-items:end;gap:20px;color:#c9c0b3;font-size:10px}.footer-bottom .pro-info{text-align:right}.footer a:hover{color:#d3c19b}
+@media(max-width:1000px){.wrap{width:min(100% - 48px,860px)}.head-inner{height:80px}.brand img{width:195px;height:58px}.nav{gap:14px}.nav a{font-size:11px}.nav .nav-cta{padding:10px}.hero-grid{gap:34px}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-grid{grid-template-columns:1fr 1fr}.practice-block{grid-template-columns:150px 1fr}}
+@media(max-width:760px){.wrap{width:calc(100% - 38px)}.head-inner{height:74px}.brand{min-width:unset}.brand img{width:190px;height:54px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:74px;left:0;right:0;padding:17px 19px 22px;background:var(--paper);border-bottom:1px solid var(--line);align-items:stretch;flex-direction:column;gap:0}.nav.open{display:flex}.nav a{padding:12px 5px;border-bottom:1px solid var(--line);font-size:13px}.nav .nav-cta{margin-top:12px;text-align:center;border:0}.hero{padding:55px 0 59px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero h1{font-size:clamp(47px,12vw,70px)}.hero-art{min-height:240px}.hero-plain{padding:55px 0}.section{padding:58px 0}.section-head{display:block}.section-head p{margin-top:15px}.split{grid-template-columns:1fr;gap:34px}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.practice-block{grid-template-columns:110px minmax(0,1fr);gap:22px;padding:28px 22px}.practice-icon{height:110px}.practice-icon svg{width:72px;height:72px}.practice-copy h2{font-size:27px}.contact-grid{grid-template-columns:1fr;gap:38px}.legal-layout{grid-template-columns:1fr;gap:25px}.legal-aside{position:static}.legal-aside a{display:inline-block;margin:5px 14px 5px 0}.founder{grid-template-columns:1fr;gap:28px}.founder-mark{min-height:210px}.cta-grid{display:block}.cta-grid .button{margin-top:22px}}
+@media(max-width:520px){.services-grid{grid-template-columns:1fr}.service{min-height:unset}.practice-services-grid .practice-service{min-height:205px}.value-list,.commitments{grid-template-columns:1fr}.practice-block{grid-template-columns:1fr;gap:17px}.practice-icon{height:64px;justify-content:flex-start;border-right:0;border-bottom:1px solid currentColor}.practice-icon svg{width:56px;height:56px}.practice-index{gap:6px}.practice-index a{font-size:10px;padding:7px 8px}.form-grid{grid-template-columns:1fr}.field.wide{grid-column:auto}.footer-grid{grid-template-columns:1fr;gap:25px}.footer-bottom{display:block}.footer-bottom .pro-info{text-align:left;margin-top:10px}.step{grid-template-columns:54px 1fr;gap:15px}.step-mark{font-size:35px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+.founder-photo{margin:0;min-height:320px;background:#ded4c3;border:1px solid var(--brass);overflow:hidden}.founder-photo img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover;object-position:center 28%}
+@media(max-width:760px){.founder-photo,.founder-photo img{min-height:280px}}
+
+
+.practice-icon .ph{font-size:88px;line-height:1}.mini-icon{display:inline-flex;align-items:center;justify-content:center}.mini-icon .ph{font-size:31px;line-height:1}
+
+
+.founder-photo{margin:0;min-height:320px;background:#ded4c3;border:1px solid var(--brass);overflow:hidden}.founder-photo img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover;object-position:center 28%}@media(max-width:760px){.founder-photo,.founder-photo img{min-height:280px}}
+
+/* Quiet, tactile motion that supports the firm's editorial visual language. */
+.nav a,.footer a,.practice-index a,.service,.practice-icon,.mini-icon,.button,.field input,.field select,.field textarea{transition:color .18s ease,background-color .18s ease,border-color .18s ease,transform .24s cubic-bezier(.16,1,.3,1),box-shadow .2s ease}
+.nav a:not(.nav-cta):hover,.footer a:hover{color:var(--brass-dark)}
+.nav .nav-cta:hover,.button:hover{transform:translateY(-2px)}
+.service:hover{transform:translateY(-3px)}
+.service:hover .mini-icon,.practice-service:hover .mini-icon{transform:scale(1.08)}
+.practice-block:hover .practice-icon{transform:translateX(4px)}
+.practice-index a:hover{transform:translateY(-2px)}
+.field input:focus,.field select:focus,.field textarea:focus{box-shadow:0 0 0 3px rgba(167,139,86,.16)}
+
+/* The homepage's first impression is a single, restrained brand reveal. */
+.hero:not(.hero-plain) .hero-grid>div:first-child>*{animation:brand-arrive .65s cubic-bezier(.16,1,.3,1) both}
+.hero:not(.hero-plain) .hero-grid>div:first-child>.eyebrow{animation-delay:.04s}
+.hero:not(.hero-plain) .hero-grid>div:first-child>h1{animation-delay:.11s}
+.hero:not(.hero-plain) .hero-grid>div:first-child>.subhead{animation-delay:.18s}
+.hero:not(.hero-plain) .hero-grid>div:first-child>.lead:nth-of-type(3){animation-delay:.24s}
+.hero:not(.hero-plain) .hero-grid>div:first-child>.lead:nth-of-type(4){animation-delay:.3s}
+.hero:not(.hero-plain) .hero-grid>div:first-child>.actions{animation-delay:.37s}
+.hero:not(.hero-plain) .hero-art{animation:brand-art-arrive .85s cubic-bezier(.16,1,.3,1) .16s both}
+@keyframes brand-arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes brand-art-arrive{from{opacity:0;clip-path:inset(0 0 0 14%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){.hero:not(.hero-plain) .hero-grid>div:first-child>*,.hero:not(.hero-plain) .hero-art{animation:none}.nav .nav-cta:hover,.button:hover,.service:hover,.practice-index a:hover,.practice-block:hover .practice-icon{transform:none}}
+
+
+.value.vision h3,.value.mission h3{display:flex;align-items:center;gap:10px}.value.vision h3 .ph,.value.mission h3 .ph{flex:none;color:var(--brass-dark);font-size:23px;line-height:1}
+
+/* Purposeful supporting icons, social links, and an accessible office map. */
+.value h3,.step h2,.office-map h2{display:flex;align-items:center;gap:10px}
+.heading-symbol{flex:none;color:var(--brass-dark);font-size:.9em;line-height:1}
+.social-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:18px}
+.social-links a{display:inline-flex;align-items:center;gap:7px;color:#f0e8db;text-decoration:none;font-size:11px}
+.social-links .ph{color:#d3c19b;font-size:18px;line-height:1;transition:transform .2s ease}
+.social-links a:hover .ph{transform:translateY(-2px)}
+.map-frame{width:100%;aspect-ratio:16/7;min-height:320px;border:1px solid var(--line);background:#e9e1d4;overflow:hidden}
+.map-frame iframe{display:block;width:100%;height:100%;min-height:320px;border:0}
+.map-directions{margin-top:20px;gap:9px}
+.map-directions .ph{font-size:18px}
+@media(max-width:760px){.map-frame{aspect-ratio:4/3;min-height:280px}.map-frame iframe{min-height:280px}}
+
+/* Deepen brass callout panels so white copy stays both harmonious and readable. */
+.cta-band{background:var(--brass-dark);color:var(--white)}
+.cta-band p{color:var(--white)}
+.cta-band .button{background:var(--white);color:var(--ink);border-color:var(--white)}
+
+/* Keep the Team introduction visually connected to the founder profile. */
+.team-page .hero-plain{padding-bottom:28px}
+.team-page .founder-section{padding-top:30px}
+.team-page .founder{align-items:start}
+
+/* Let the founder portrait match the full profile copy height. */
+.team-page .founder{align-items:stretch}
+.team-page .founder-photo{height:100%}
+/* De Celestino Incorporated brand typefaces */
+@font-face{font-family:"Gumani";src:url("Gumani.ttf") format("truetype");font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:"Poppins Light";src:url("Poppins-Light.ttf") format("truetype");font-style:normal;font-weight:300;font-display:swap}
+:root{--serif:"Gumani",Georgia,"Times New Roman",serif;--sans:"Gumani",Georgia,"Times New Roman",serif;--subtext:"Poppins Light",Arial,sans-serif}
+.eyebrow,.nav a,.button,.subhead,.hero .lead,.practice-index a,.service p,.link-arrow,.practice-copy p,.practice-detail-copy p,.practice-detail-copy>a,.value p,.commitment p,.step p,.contact-row dt,.form-intro,.field label,.field input,.field select,.field textarea,.help,.check,.notice,.legal-aside a,.legal-aside strong,.legal-copy p,.footer h2,.footer p,.footer a,.footer-bottom,.practice-photo-credit{font-family:var(--subtext)}
+.practice-detail{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:clamp(28px,5vw,64px);align-items:center;padding:30px 0}
+.practice-detail-copy{max-width:78ch}
+.practice-image{width:min(100%,320px);aspect-ratio:1;margin:0;justify-self:end;overflow:hidden;border:1px solid var(--line);background:#e7dfd1}
+.practice-image-link{display:block;width:100%;height:100%;overflow:hidden}
+.practice-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.practice-image-link:hover img,.practice-image-link:focus-visible img{transform:scale(1.035)}
+.practice-image figcaption{padding:7px 0 0;font:300 10px/1.4 var(--subtext);color:var(--muted)}
+.practice-image .practice-photo-credit{font-size:10px;color:var(--muted);text-decoration-color:var(--brass);text-underline-offset:3px}
+@media(max-width:760px){.practice-detail{grid-template-columns:minmax(0,1fr);gap:20px}.practice-image{width:min(100%,360px);justify-self:start}}
+.practice-image{aspect-ratio:auto;overflow:visible;border:0;background:transparent}
+.practice-image-link{height:auto;aspect-ratio:1;border:1px solid var(--line);background:#e7dfd1}
+
+/* Subtle photo textures give the dark panels depth without reducing text contrast. */
+.hero,.section.dark,.practice-block:not(:nth-child(even)),.footer{position:relative;isolation:isolate}
+.hero::before,.section.dark::before,.practice-block:not(:nth-child(even))::before,.footer::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-position:center;background-size:cover;background-repeat:no-repeat}
+.hero::before,.section.dark::before{background-image:url("courthouse-texture.jpg");opacity:.2}
+.practice-block:not(:nth-child(even))::before,.footer::before{background-image:url("charcoal-texture.jpg");opacity:.16}
+.hero>.wrap,.section.dark>.wrap,.footer>.wrap,.practice-block>*{position:relative;z-index:1}
+
+/* Make the supplied lion the clear focal point inside the home hero frame. */
+.hero-art{overflow:hidden;background:#191718;border-color:rgba(255,255,255,.3)}
+.hero-art img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 20%;filter:grayscale(1) brightness(.82) contrast(1.08);z-index:0}
+.hero-art::before{content:"";position:absolute;inset:0;background:rgba(24,22,22,.15);z-index:1;pointer-events:none}
+.hero-art::after{z-index:2}
+
+/* Founder portrait: keep the supplied photo local and place the caption over a dark fade. */
+.team-page .founder-photo{position:relative;isolation:isolate;min-height:380px;background:#171516}
+.team-page .founder-photo img{position:absolute;inset:0;z-index:0;width:100%;height:100%;min-height:100%;object-fit:cover;object-position:center 25%;filter:brightness(.88)}
+.team-page .founder-photo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,18,18,.08) 0%,rgba(20,18,18,.1) 40%,rgba(20,18,18,.82) 100%)}
+.team-page .founder-photo figcaption{position:absolute;z-index:2;right:clamp(20px,4vw,38px);bottom:clamp(20px,4vw,38px);left:clamp(20px,4vw,38px);display:grid;gap:5px;color:var(--white)}
+.team-page .founder-photo figcaption strong{font:400 clamp(21px,2.2vw,29px)/1.1 var(--serif);color:var(--white)}
+.team-page .founder-photo figcaption span{font:300 11px/1.5 var(--subtext);letter-spacing:.12em;text-transform:uppercase;color:#e0c78f}
+@media(max-width:760px){.team-page .founder-photo{min-height:300px}}
+
+/* Team hero and founder share one continuous image crop and a left-weighted dark gradient. */
+.team-page .team-intro-stack{position:relative;isolation:isolate;background-image:linear-gradient(90deg,rgba(18,16,17,.94) 0%,rgba(24,22,23,.78) 45%,rgba(24,22,23,.48) 100%),url("courthouse-texture.jpg");background-repeat:no-repeat;background-position:center 42%;background-size:cover}
+.team-page .hero,.team-page .founder-section{background:transparent}
+.team-page .hero::before,.team-page .founder-section::before{content:none;display:none}
+
+/* Subtle looping homepage hero film replaces the pillar still; a left-weighted black veil keeps the copy clear. */
+.home-page .hero{position:relative;isolation:isolate;overflow:hidden;background:#171516}
+.home-page .hero-video{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center 50%;opacity:.78;pointer-events:none}
+.home-page .hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(15,14,15,.9) 0%,rgba(18,17,18,.76) 48%,rgba(18,17,18,.58) 100%);opacity:1}
+.home-page .hero>.wrap{position:relative;z-index:2}
+@media(prefers-reduced-motion:reduce){.home-page .hero-video{display:none}.home-page .hero{background:#171516 url("lion-hero.jpg") center/cover no-repeat}}
+
+/* Keep the complete horizontal firm mark visible beside the desktop navigation. */
+.brand{flex:0 0 250px;min-width:0;overflow:visible}
+.brand img{display:block;width:100%;height:auto;max-height:66px;object-fit:contain;object-position:left center;flex:0 0 auto}
+@media(max-width:1000px){.brand{flex-basis:205px}.brand img{max-height:62px}}
+@media(max-width:760px){.brand{flex-basis:190px}.brand img{max-height:56px}}
+
+/* The home frame now spotlights the supplied firm banner artwork. */
+.home-page .hero-art img{object-position:center center;transform:scale(1.1);filter:brightness(.9) contrast(1.04)}
+.home-page .hero-art::before{background:rgba(18,17,18,.12)}
+@media(prefers-reduced-motion:reduce){.home-page .hero{background:#171516 url("courthouse-texture.jpg") center/cover no-repeat}}
+
+/* Subtle half-lion watermark sits behind the footer content. */
+.footer{position:relative;isolation:isolate;overflow:hidden}
+.footer::before{z-index:0}
+.footer-watermark{position:absolute;z-index:1;right:4%;bottom:-4%;height:112%;max-height:470px;width:auto;max-width:36%;object-fit:contain;opacity:.24;filter:brightness(0) invert(1);pointer-events:none;user-select:none}
+.footer>.wrap{position:relative;z-index:2}
+@media(max-width:760px){.footer-watermark{height:78%;max-height:330px;max-width:42%;right:0;bottom:-2%;opacity:.2}}
+
+/* Keep the complete half-lion watermark visible at the left of the footer. */
+.footer-watermark{left:3%;right:auto;bottom:0;height:88%;max-height:370px;max-width:30%;object-fit:contain;object-position:left bottom;opacity:.24}
+@media(max-width:760px){.footer-watermark{left:0;right:auto;bottom:0;height:62%;max-height:250px;max-width:40%;object-position:left bottom;opacity:.2}}
+
+/* Align the footer lion with the first text column at each layout width. */
+.footer-watermark{left:max(calc((100% - 1200px)/2),32px);right:auto}
+@media(max-width:1000px){.footer-watermark{left:max(calc((100% - 860px)/2),24px)}}
+@media(max-width:760px){.footer-watermark{left:19px;right:auto}}
+
+/* Deepen the courthouse imagery overlays so light text stays legible. */
+.hero::before,.section.dark::before{background-image:linear-gradient(90deg,rgba(12,10,11,.72) 0%,rgba(12,10,11,.64) 100%),url("courthouse-texture.jpg");opacity:1}
+.home-page .hero::before{background:linear-gradient(90deg,rgba(12,10,11,.95) 0%,rgba(12,10,11,.86) 52%,rgba(12,10,11,.72) 100%)}
+.team-page .team-intro-stack{background-image:linear-gradient(90deg,rgba(12,10,11,.96) 0%,rgba(15,13,14,.9) 45%,rgba(18,16,17,.78) 100%),url("courthouse-texture.jpg")}
+
+/* Restore the original home video tone; keep the stronger veil on the pictured approach section. */
+.home-page .hero::before{background:linear-gradient(90deg,rgba(15,14,15,.9) 0%,rgba(18,17,18,.76) 48%,rgba(18,17,18,.58) 100%);opacity:1}
+.hero::before,.section.dark::before{background-image:url("courthouse-texture.jpg");opacity:.2}
+.home-page .section.dark.on-dark::before{background-image:linear-gradient(90deg,rgba(12,10,11,.86) 0%,rgba(12,10,11,.8) 100%),url("courthouse-texture.jpg");opacity:1}
+
+/* Warm corner lighting preview, applied only to the home page introduction section. */
+.home-page main>.section.white:first-of-type{position:relative;isolation:isolate;background-color:var(--paper);background-image:radial-gradient(ellipse 72% 150% at 106% -8%,rgba(128,104,61,.24) 0%,rgba(128,104,61,.12) 38%,transparent 74%),radial-gradient(ellipse 70% 145% at -8% 108%,rgba(128,104,61,.2) 0%,rgba(128,104,61,.1) 40%,transparent 76%)}
+
+/* Soft ambient bronze pools, inspired by the supplied reference. */
+.ambient-lit{position:relative;isolation:isolate;overflow:hidden}
+.ambient-lit::before{content:"";position:absolute;inset:-8%;z-index:0;pointer-events:none;background:radial-gradient(ellipse 54% 58% at 96% 6%,rgba(128,104,61,.24) 0%,rgba(128,104,61,.12) 36%,rgba(128,104,61,.03) 64%,transparent 82%),radial-gradient(ellipse 52% 48% at 94% 92%,rgba(128,104,61,.15) 0%,rgba(128,104,61,.08) 44%,transparent 78%),radial-gradient(ellipse 50% 56% at 12% 96%,rgba(128,104,61,.18) 0%,rgba(128,104,61,.08) 42%,rgba(128,104,61,.02) 68%,transparent 84%),radial-gradient(ellipse 42% 38% at 4% 4%,rgba(128,104,61,.1) 0%,rgba(128,104,61,.04) 48%,transparent 76%);animation:ambient-glow-drift 16s ease-in-out infinite alternate;transform-origin:center}
+.ambient-lit>.wrap{position:relative;z-index:1}
+.ambient-lit.dark::before{background:radial-gradient(ellipse 54% 58% at 96% 6%,rgba(128,104,61,.2) 0%,rgba(128,104,61,.1) 36%,transparent 82%),radial-gradient(ellipse 50% 56% at 12% 96%,rgba(128,104,61,.16) 0%,rgba(128,104,61,.07) 42%,transparent 84%),linear-gradient(90deg,rgba(12,10,11,.86) 0%,rgba(12,10,11,.8) 100%),url("courthouse-texture.jpg");background-position:center;background-size:cover;opacity:1}
+@keyframes ambient-glow-drift{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.035) translate3d(-.7%,.5%,0)}}
+@media(prefers-reduced-motion:reduce){.ambient-lit::before{animation:none}}
+.home-page .section.dark.on-dark.ambient-lit::before{background:radial-gradient(ellipse 54% 58% at 96% 6%,rgba(128,104,61,.2) 0%,rgba(128,104,61,.1) 36%,transparent 82%),radial-gradient(ellipse 50% 56% at 12% 96%,rgba(128,104,61,.16) 0%,rgba(128,104,61,.07) 42%,transparent 84%),linear-gradient(90deg,rgba(12,10,11,.86) 0%,rgba(12,10,11,.8) 100%),url("courthouse-texture.jpg");background-position:center;background-size:cover;opacity:1}
+
+/* Interactive bronze cursor spotlight, layered on top of the static ambient
+   pools above (full strength, matching the pools' own intensity). Opt in
+   per-section with "ambient-lit interactive"; the spotlight is driven by
+   assets/ambient-interactive.js, which sets --mx/--my/--glow-o as the
+   pointer moves and fades the layer in and out on hover. */
+.ambient-lit.interactive{--mx:50%;--my:32%;--glow-o:0}
+.ambient-lit.interactive::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:var(--glow-o);transition:opacity .45s ease;mix-blend-mode:multiply;background:radial-gradient(circle 480px at var(--mx) var(--my),rgba(128,104,61,.2) 0%,rgba(128,104,61,.09) 35%,rgba(128,104,61,.02) 62%,transparent 80%)}
+@media(prefers-reduced-motion:reduce),(hover:none){.ambient-lit.interactive::after{display:none}}
+
+/* A standalone warm highlight that drifts and pulses on a slow loop of its
+   own, independent of hover, so these sections always feel a little alive
+   rather than only lighting up on interaction. Markup-only (no JS needed):
+   a single <div class="amb-highlight"> placed as the first child of the
+   section. Normal blend (not multiply) so it can actually brighten the
+   paper slightly, the way a sheen of light would. */
+.ambient-lit.interactive .amb-highlight{position:absolute;top:-30%;left:-25%;width:62%;height:160%;z-index:0;pointer-events:none;background:linear-gradient(100deg,transparent 0%,rgba(255,247,226,.32) 45%,rgba(255,247,226,.1) 58%,transparent 100%);filter:blur(14px);animation:amb-highlight-drift 17s ease-in-out infinite}
+@keyframes amb-highlight-drift{0%{transform:translate(-6%,-4%) scale(1);opacity:.4}50%{transform:translate(58%,16%) scale(1.18);opacity:.7}100%{transform:translate(-6%,-4%) scale(1);opacity:.4}}
+@media(prefers-reduced-motion:reduce){.ambient-lit.interactive .amb-highlight{animation:none;opacity:.45}}
